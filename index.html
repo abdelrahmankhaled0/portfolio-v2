@@ -277,7 +277,7 @@ footer code{font-family:var(--f-mono);color:var(--sky)}
   <div class="wrap">
     <div class="head">
       <div><div class="eyebrow">Selected work</div><h2>Apps I've shipped</h2></div>
-      <p class="mute">Healthcare, e-commerce and real-time queue management. Tap the dots or hover a phone to flip through real screens.</p>
+      <p class="mute">Islamic, healthcare, e-commerce and real-time queue management apps. Tap the dots or hover a phone to flip through real screens.</p>
     </div>
     <div id="projects"></div>
   </div>
@@ -364,6 +364,12 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- data ---------- */
 const projects=[
+ {name:'Al-Bararah',kind:'Islamic companion app · Arabic RTL',date:'Nov 2026',badge:'Arabic-first · live API',
+  desc:'An all-in-one Islamic app: Quran with tafsir, word meanings and mutashabihat, prayer times with adhan reminders, a Qibla compass, azkar and hadith, a Hijri calendar and a zakat calculator. Arabic and English, light and dark.',
+  facts:[['9','feature modules'],['33','API endpoints'],['AR/EN','localization']],
+  tags:['Flutter','Cubit','Retrofit','Dio','GetIt','go_router','just_audio','Geolocator','RTL'],
+  imgs:['barara_0.webp','barara_2.webp','barara_5.webp','barara_6.webp'],g:'linear-gradient(160deg,#10b981,#065f46)',
+  links:[['GitHub','https://github.com/abdelrahmankhaled0/elbarara'],['Case study','https://abdelrahman-khaled-dev.vercel.app/albararah']]},
  {name:'Skin Health & Care',kind:'Skin clinic app · Arabic RTL',date:'Oct 2026 — Present',badge:'Production · live API',
   desc:'A full Arabic skin-clinic app: OTP-verified sign-in, multi-step appointment booking, doctor and service catalogs, offers and packages, and before-and-after treatment results. Connected to a live REST API with cookie-based sessions.',
   facts:[['56','screens'],['Live','REST API'],['OTP','auth flow']],
@@ -451,7 +457,7 @@ const words=['Flutter','Dart','Cubit','Bloc','MVVM','Clean Architecture','GetIt'
 $('#track').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
 
 /* ---------- hero phone + hot reload ---------- */
-const heroImgs=['skinv_1.webp','taborq_0.webp','sehv_0.webp','bookv_0.webp','skinv_3.webp','dash_1.webp','bookv_2.webp','lumiere_0.webp'];
+const heroImgs=['skinv_1.webp','barara_0.webp','taborq_0.webp','sehv_0.webp','bookv_0.webp','skinv_3.webp','dash_1.webp','bookv_2.webp','lumiere_0.webp'];
 const hs=screen($('#heroScreen'),heroImgs,'linear-gradient(160deg,#3fc6ff,#1d6fd8 60%,#0b1222)','Flutter · Dart');
 let hc=0;
 function heroNext(){if($('#heroScreen').classList.contains('noimg'))return;hs[hc].classList.remove('on');do{hc=(hc+1)%hs.length}while(hs[hc].dataset.bad&&hc!==0);hs[hc].classList.add('on')}
