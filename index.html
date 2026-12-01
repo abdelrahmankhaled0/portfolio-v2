@@ -364,6 +364,12 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- data ---------- */
 const projects=[
+ {name:'Stride',kind:'Tasks · learning tracker · job applications',date:'Dec 2026',badge:'Product design · AR/EN',
+  desc:'Plan the day, finish the courses you start, and never apply to the same job twice. Redesigned end to end: a token-based design system with light and dark themes, adaptive layouts, Lottie celebrations and accessible UX flows.',
+  facts:[['3','apps in one'],['EN/AR','full RTL'],['WCAG AA','contrast']],
+  tags:['Flutter','Cubit','Hive','go_router','easy_localization','screenutil','Lottie','Design system'],
+  imgs:['stride_0.webp','stride_1.webp','stride_2.webp','stride_5.webp'],g:'linear-gradient(160deg,#818cf8,#4c1d95)',
+  links:[['Case study','https://abdelrahman-khaled-dev.vercel.app/stride']]},
  {name:'Al-Bararah',kind:'Islamic companion app · Arabic RTL',date:'Nov 2026',badge:'Arabic-first · live API',
   desc:'An all-in-one Islamic app: Quran with tafsir, word meanings and mutashabihat, prayer times with adhan reminders, a Qibla compass, azkar and hadith, a Hijri calendar and a zakat calculator. Arabic and English, light and dark.',
   facts:[['9','feature modules'],['33','API endpoints'],['AR/EN','localization']],
@@ -398,8 +404,7 @@ const projects=[
 const more=[
  {name:'Hospital Dashboard',d:'Executive KPIs, revenue chart and department performance.',img:'dash_1.webp',g:'linear-gradient(160deg,#38bdf8,#1e40af)',u:'https://abdelrahman-khaled-dev.vercel.app/hospital-dashboard'},
  {name:'Lumière',d:'Cosmetics store UI with search, filters and product details.',img:'lumiere_0.webp',g:'linear-gradient(160deg,#f9a8d4,#9d174d)',u:'https://abdelrahman-khaled-dev.vercel.app/lumiere'},
- {name:'Food Delivery',d:'Bilingual Arabic/English delivery UI with categories and cart.',img:'delivery_0.webp',g:'linear-gradient(160deg,#fb923c,#9a3412)',u:'https://abdelrahman-khaled-dev.vercel.app/food-delivery'},
- {name:'CodeDo',d:'Daily task manager with local storage and settings.',img:'codedo_0.webp',g:'linear-gradient(160deg,#a78bfa,#4c1d95)',u:'https://abdelrahman-khaled-dev.vercel.app/codedo'}
+ {name:'Food Delivery',d:'Bilingual Arabic/English delivery UI with categories and cart.',img:'delivery_0.webp',g:'linear-gradient(160deg,#fb923c,#9a3412)',u:'https://abdelrahman-khaled-dev.vercel.app/food-delivery'}
 ];
 const skills=[
  ['Mobile',['Dart','Flutter','Responsive UI','RTL / Localization']],
@@ -457,7 +462,7 @@ const words=['Flutter','Dart','Cubit','Bloc','MVVM','Clean Architecture','GetIt'
 $('#track').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
 
 /* ---------- hero phone + hot reload ---------- */
-const heroImgs=['skinv_1.webp','barara_0.webp','taborq_0.webp','sehv_0.webp','bookv_0.webp','skinv_3.webp','dash_1.webp','bookv_2.webp','lumiere_0.webp'];
+const heroImgs=['stride_0.webp','skinv_1.webp','barara_0.webp','taborq_0.webp','sehv_0.webp','bookv_0.webp','skinv_3.webp','dash_1.webp','bookv_2.webp','lumiere_0.webp'];
 const hs=screen($('#heroScreen'),heroImgs,'linear-gradient(160deg,#3fc6ff,#1d6fd8 60%,#0b1222)','Flutter · Dart');
 let hc=0;
 function heroNext(){if($('#heroScreen').classList.contains('noimg'))return;hs[hc].classList.remove('on');do{hc=(hc+1)%hs.length}while(hs[hc].dataset.bad&&hc!==0);hs[hc].classList.add('on')}
