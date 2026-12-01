@@ -386,7 +386,7 @@ const projects=[
   desc:'Book a turn at clinics and beauty centers and watch the queue move live. Ticket numbers come from a Firestore transaction, the wait is recalculated on every update, and an AI assistant (Gemini) answers by text, voice or image from real queue data.',
   facts:[['Live','queue tracking'],['Atomic','ticket numbers'],['AI','text · voice · image']],
   tags:['Flutter','Cubit','Firestore','FCM','Google Sign-In','Node.js','Gemini'],
-  imgs:['taborq_0.webp','taborq_2.webp','taborq_4.webp'],g:'linear-gradient(160deg,#22d3ee,#0f766e)',
+  imgs:['taborq_2.webp','taborq_3.webp','taborq_4.webp','taborq_5.webp'],ar:'240/393',g:'linear-gradient(160deg,#22d3ee,#0f766e)',
   links:[['GitHub','https://github.com/abdelrahmankhaled0/ITI-Final-Project-Mobile'],['Case study','https://abdelrahman-khaled-dev.vercel.app/taborq']]},
  {name:'Se7ty',kind:'Healthcare booking · Arabic-first',date:'Dec 2025',badge:'Dual-role · RTL',
   desc:'One app, two roles. Doctors build a full profile with photo, specialty and working hours; patients browse 11 specialties, search by name, see the top-rated doctors and book an appointment — in a right-to-left Arabic interface.',
@@ -443,6 +443,8 @@ projects.forEach((p,idx)=>{
   <div class="plinks">${p.links.map(([l,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${l} ↗</a>`).join('')}
   ${p.private?'<span class="lock">🔒 Client repository is private</span>':''}</div></div>`;
   P.appendChild(a);
+  // Screenshots that are wider than the default 9:19 frame get a matching frame instead of being cropped.
+  if(p.ar)a.querySelector('.phone').style.aspectRatio=p.ar;
   const sc=a.querySelector('.screen'),imgs=screen(sc,p.imgs,p.g,p.name),dots=a.querySelector('.dots');
   let cur=0;
   const go=i=>{imgs[cur].classList.remove('on');dbs[cur].classList.remove('on');cur=i;imgs[cur].classList.add('on');dbs[cur].classList.add('on')};
